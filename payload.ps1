@@ -20,7 +20,7 @@ Pass: TaskPass123!
 "@
 
 # 5. Define Webhook and Send
-$u = 'https://discord.com/api/webhooks/1496188592916267162/iI_AdCGl--Z5TS1uPPzeEA56Ct6PV0h891AigcrSdyrTfEPYFHL967weKfdGusXogpjL'
+$u = 'Enter Your Webhook'
 
 # Use a hashtable for the body to ensure clean JSON conversion
 $body = @{ content = $m } | ConvertTo-Json
